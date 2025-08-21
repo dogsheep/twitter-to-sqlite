@@ -8,7 +8,7 @@ from twitter_to_sqlite import utils
 
 @pytest.fixture
 def tweets():
-    return json.load(open(pathlib.Path(__file__).parent / "tweets.json"))
+    return json.load(open(pathlib.Path(__file__).parent / "tweets.json", encoding='utf-8'))
 
 
 @pytest.fixture
